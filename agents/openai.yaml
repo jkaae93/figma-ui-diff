@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma UI Diff"
+  short_description: "피그마 프레임을 HTML로 추출하고 이전 스냅샷과 비교해 변경된 노드만 반영합니다"
+  default_prompt: "$figma-ui-diff 로 피그마에서 바뀐 화면을 찾고 수정된 부분만 반영해 줘."
